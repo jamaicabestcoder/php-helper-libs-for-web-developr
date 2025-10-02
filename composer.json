@@ -1,0 +1,24 @@
+{
+    "name": "modular/modular",
+    "description": "Modular consists of core functionalities commonly used across projects, including security, helpers, and utilities.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Omaine Lewis",
+            "email": "lewisomaine@yahoo.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modular\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "require-dev": {},
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
